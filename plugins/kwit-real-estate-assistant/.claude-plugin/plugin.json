@@ -1,6 +1,6 @@
 {
   "name": "kwit-real-estate-assistant",
-  "version": "0.8.3",
+  "version": "0.8.4",
   "description": "Weatherly, the assistant for Keller Williams Intown Atlanta agents. Hand it real estate work in plain English (a listing appointment or CMA, a buyer consult, a showing day, an open house, an inspection report, logging your week) and it does the prep the KWIT way, pulls comps on its own, asks only for what's missing, and checks before it sends, books or changes anything.",
   "author": {
     "name": "Drew Cochran, Keller Williams Intown Atlanta"
