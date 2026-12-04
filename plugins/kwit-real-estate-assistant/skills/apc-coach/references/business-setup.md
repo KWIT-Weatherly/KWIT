@@ -17,6 +17,7 @@ DRAFT for Drew to confirm against KWIT onboarding. Weatherly does the parts mark
 - [ ] **W** Bio draft in the agent's voice (short and long)
 - [ ] **W** Email signature with the brokerage name and phone, per Georgia advertising rules
 - [ ] **W** Google Business Profile copy, ready to paste
+- [ ] **W** KW agent website checkup, then hero line, bio and first neighborhood pages (`agent-website`)
 - [ ] Bios from the Rookie portal's Bio Creator (Zillow, LinkedIn, Instagram); **W** fills any gaps
 - [ ] **W** Social profile setup; agent posts their "I'm officially licensed" announcement (Weatherly drafts; agent approves)
 - [ ] Copy of the KWIT Core Kit in their Canva (`marketing-materials`)
