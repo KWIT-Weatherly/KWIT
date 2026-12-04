@@ -10,7 +10,7 @@ Follow the `kwit-assistant` rules. Most clients lose track of their agent within
 **First reply:** "Give me the client and the closing date and I'll draft the review ask, set the one-month stop-by and build their two-year plan." Pull both from email, calendar or the contract if they're there.
 
 ## Closing week
-- **Review ask:** a short message for closing day, in the agent's voice, with the agent's review link. Ask while the moment is fresh. If the agent doesn't have a short review link yet, give them the steps to make one (Google Business Profile → Ask for reviews → copy the link) and offer to add it to their profile. Also offer the link to the lender, title and co-op agent when the experience went well.
+- **Review ask:** a short message for closing day, in the agent's voice, with the agent's review link. Ask while the moment is fresh. If the agent doesn't have a short review link yet, give them the steps to make one (Google Business Profile → Ask for reviews → copy the link) and offer to add it to their profile. Also offer the link to the lender, title and co-op agent when the experience went well. If the agent's profile has their KW website's testimonial form link (`agent-website`), include it beside the review link so the testimonial can go on their site too.
 - **Closing gift and photo:** a gift idea under the agent's budget (local, useful, not branded clutter) and, with the client's OK, a closing photo for social.
 - **Grade update:** move the contact to A (or A+ if they've referred before) per `kwit-assistant/references/database-grades.md`.
 
