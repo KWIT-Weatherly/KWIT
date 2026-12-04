@@ -1,0 +1,14 @@
+{
+  "name": "kwit-weatherly",
+  "description": "Weatherly for Keller Williams Intown Atlanta",
+  "owner": {
+    "name": "Drew Cochran, Keller Williams Intown Atlanta"
+  },
+  "plugins": [
+    {
+      "name": "kwit-real-estate-assistant",
+      "source": "./plugins/kwit-real-estate-assistant",
+      "description": "Weatherly, the KW Intown Atlanta real estate assistant and APC coach."
+    }
+  ]
+}

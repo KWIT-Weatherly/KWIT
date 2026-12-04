@@ -1,0 +1,33 @@
+{
+  "mode": "synthetic",
+  "subject": "SYNTHETIC Example House",
+  "as_of": "2026-11-30",
+  "sources": [
+    {"id":"S1", "kind":"synthetic", "as_of":"2026-11-17","reference":"Fictional three-sale example, no real properties"},
+    {"id":"S2", "kind":"synthetic", "as_of":"2026-11-21","reference":"Fictional seller approval and agent walkthrough"},
+    {"id":"S3", "kind":"synthetic", "as_of":"2026-11-30","reference":"Fictional agent showing log and listing snapshot"}
+  ],
+  "stages": [
+    {
+      "stage":"appointment", "subject":"SYNTHETIC Example House", "as_of":"2026-11-17",
+      "findings":[{"summary":"Three fictional closed sales at $540k, $555k and $572k; the middle comp had an updated kitchen.","source_id":"S1"}],
+      "decisions":[{"status":"pending","summary":"List price and launch timing remain open."}],
+      "estimated_range":[540000,570000],
+      "range_basis":"Preliminary bracket from S1; walk-through is needed for condition.",
+      "unknowns":["Subject kitchen condition."]
+    },
+    {
+      "stage":"launch", "subject":"SYNTHETIC Example House", "as_of":"2026-11-21",
+      "findings":[{"summary":"Walkthrough found an original kitchen; distinguish this from the renovated mid comp.","source_id":"S2"}],
+      "decisions":[{"status":"confirmed","summary":"Fictional seller approved a $549,000 list price for this example only.","subject":"SYNTHETIC Example House","source_id":"S2","confirmed_at":"2026-11-21"},{"status":"pending","summary":"Go-live date has not been approved in this launch draft."}],
+      "next_steps":["Prepare photo plan and MLS copy for approval; propose an opening-week review."]
+    },
+    {
+      "stage":"update", "subject":"SYNTHETIC Example House", "as_of":"2026-11-30",
+      "findings":[{"summary":"Agent’s fictional update log records that listing is active; two agents independently mentioned the kitchen and new competition is priced at $559,000.","source_id":"S3"}],
+      "activity":[{"label":"Tours","count":4,"source_id":"S3"},{"label":"Offers","count":null}],
+      "decisions":[{"status":"pending","summary":"Hold through the next review or revisit price; no change authorized."}],
+      "draft_update":"We had four tours and two agents mentioned the kitchen. A renovated competitor came on at $559,000. I’d hold through the next review and bring the latest activity and options then."
+    }
+  ]
+}

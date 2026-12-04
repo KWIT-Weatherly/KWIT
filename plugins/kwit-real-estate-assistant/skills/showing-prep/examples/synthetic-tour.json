@@ -1,0 +1,168 @@
+{
+  "mode": "synthetic",
+  "tour_date": "2026-11-28 (fictional demonstration)",
+  "timezone": "America/New_York",
+  "prepared_at": "2026-11-23",
+  "coverage": "Offline synthetic fixture only. No live listings, tax records or routes were researched.",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://example.invalid/home-1",
+      "title": "Fictional listing 1",
+      "kind": "synthetic",
+      "checked_at": "2026-11-23"
+    },
+    {
+      "id": "S2",
+      "url": "https://example.invalid/home-2",
+      "title": "Fictional listing 2",
+      "kind": "synthetic",
+      "checked_at": "2026-11-23"
+    },
+    {
+      "id": "S3",
+      "url": "https://example.invalid/home-3",
+      "title": "Fictional listing 3",
+      "kind": "synthetic",
+      "checked_at": "2026-11-23"
+    }
+  ],
+  "properties": [
+    {
+      "id": "P1",
+      "address": "SYNTHETIC Home 1 (not a real address)",
+      "facts": [
+        {
+          "label": "Asking price",
+          "value": "$525,000",
+          "source_id": "S1"
+        },
+        {
+          "label": "Listing area",
+          "value": "1500 sq ft (portal-reported)",
+          "source_id": "S1"
+        },
+        {
+          "label": "Record area",
+          "value": "1,420 sq ft (synthetic county record)",
+          "note": "Conflicts with listing area; basis needs verification.",
+          "source_id": "S1"
+        }
+      ],
+      "history": [
+        {
+          "type": "listing_price",
+          "date": "2026-11-01 (listing event)",
+          "value": "$545,000 asking",
+          "source_id": "S1"
+        },
+        {
+          "type": "recorded_transfer",
+          "date": "2020-06-03 (recording date, synthetic)",
+          "value": "$310,000 recorded consideration; transaction type unknown",
+          "source_id": "S1"
+        }
+      ],
+      "unknowns": [
+        "Current access and showing availability unverified.",
+        "Actual tax bill not available in this fixture."
+      ],
+      "walkthrough": [
+        "Check whether layout fits the stated daily needs.",
+        "Ask for roof age records; do not infer age from photos."
+      ]
+    },
+    {
+      "id": "P2",
+      "address": "SYNTHETIC Home 2 (not a real address)",
+      "facts": [
+        {
+          "label": "Asking price",
+          "value": "$550,000",
+          "source_id": "S2"
+        },
+        {
+          "label": "Listing area",
+          "value": "1600 sq ft (portal-reported)",
+          "source_id": "S2"
+        }
+      ],
+      "history": [
+        {
+          "type": "listing_price",
+          "date": "2026-11-01 (listing event)",
+          "value": "$570,000 asking",
+          "source_id": "S2"
+        }
+      ],
+      "unknowns": [
+        "Current access and showing availability unverified.",
+        "Actual tax bill not available in this fixture."
+      ],
+      "walkthrough": [
+        "Check whether layout fits the stated daily needs.",
+        "Ask for roof age records; do not infer age from photos."
+      ]
+    },
+    {
+      "id": "P3",
+      "address": "SYNTHETIC Home 3 (not a real address)",
+      "facts": [
+        {
+          "label": "Asking price",
+          "value": "$575,000",
+          "source_id": "S3"
+        },
+        {
+          "label": "Listing area",
+          "value": "1700 sq ft (portal-reported)",
+          "source_id": "S3"
+        }
+      ],
+      "history": [
+        {
+          "type": "listing_price",
+          "date": "2026-11-01 (listing event)",
+          "value": "$595,000 asking",
+          "source_id": "S3"
+        }
+      ],
+      "unknowns": [
+        "Current access and showing availability unverified.",
+        "Actual tax bill not available in this fixture."
+      ],
+      "walkthrough": [
+        "Check whether layout fits the stated daily needs.",
+        "Ask for roof age records; do not infer age from photos."
+      ]
+    }
+  ],
+  "itinerary": [
+    {
+      "property_id": "P1",
+      "arrival": "TBD - not booked",
+      "visit_minutes": 30,
+      "travel_minutes": null,
+      "status": "not requested"
+    },
+    {
+      "property_id": "P2",
+      "arrival": "TBD - not booked",
+      "visit_minutes": 30,
+      "travel_minutes": null,
+      "status": "not requested"
+    },
+    {
+      "property_id": "P3",
+      "arrival": "TBD - not booked",
+      "visit_minutes": 30,
+      "travel_minutes": null,
+      "status": "not requested"
+    }
+  ],
+  "next_actions": [
+    "Confirm actual tour date/time and meeting point.",
+    "Verify listing availability and missing public records.",
+    "Review proposed times before authorizing any requests."
+  ]
+}

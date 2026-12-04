@@ -1,0 +1,13 @@
+# Property handoff | [exact address + unit / verified parcel if available]
+- Case identity and view date:
+- Stage: appointment prep / launch draft / seller update; draft versus done:
+- Sources read: [ID + exact URL or exact authorized file + type + checked date]; missing sources:
+- Evidence: subject, closed, pending, active competition, unmatched criteria, condition questions:
+- Recommended range with confidence and reasons (or insufficient evidence):
+- Launch positions and search brackets; prior recommendation:
+- Seller decisions (only if confirmed, with source/date); pending choices:
+- Last changed + why:
+- Prep/launch actions and owners; 14-day review / broader phases where relevant:
+- New listing activity and market changes since prior brief (missing ≠ zero):
+- Seller update draft (not sent); one decision and next review:
+- Outstanding approvals / broker flags:
